@@ -2,7 +2,7 @@
   "version": "1.0.6.0",
   "notes": "修复启动/更新后空白窗口：显示独立加载界面和资源下载进度",
   "url": "moling-1.0.6.0.zip",
-  "size": 9986174,
-  "sha256": "f60955c07f494e4ce5bfebd6317c3faeb1e81cc70dc4a4c0338d639133b3dc58",
-  "releasedAt": "2026-12-19T21:34:11+08:00"
+  "size": 9986181,
+  "sha256": "79dec1ac5053cdf94b9526b79fc4324d9dfb69e0096260f17cd6cb718bd5079e",
+  "releasedAt": "2026-12-19T21:35:32+08:00"
 }
