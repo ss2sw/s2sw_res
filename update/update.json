@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6.2",
-  "notes": "世界Boss进入后自动切换为 1-Time Battle，修复 3-Time 识别异常",
-  "url": "moling-1.0.6.2.zip",
-  "size": 9986234,
-  "sha256": "a32391cac5192fd63f06fa2f7d99ef464a7141d6bcf84bd1ab5e00a19fd3b38e",
-  "releasedAt": "2026-12-19T22:12:57+08:00"
+  "version": "1.0.6.3",
+  "notes": "允许 Release 和 Debug 同时运行：单实例仅限制同目录，Debug 控制 API 使用 9602",
+  "url": "moling-1.0.6.3.zip",
+  "size": 9986236,
+  "sha256": "d03937043142c6d81cb52036f81a7c246e6a43e967aa707e74d3084f9524dfd4",
+  "releasedAt": "2026-12-19T22:21:42+08:00"
 }
