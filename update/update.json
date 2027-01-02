@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7.8",
-  "notes": "省电休眠复查修正：把进入睡眠的判定移到全部到点检查之后；睡前/睡中反复确认所有定时器就绪（含 Weekly 日期切换、Pause/Stop/Sleep），不会再有就绪任务被睡过；暂停期间继续睡到点重开；启动失败不再吞异常；倒计时统一按 HH:MM:SS / D.HH:MM:SS 规则显示。",
-  "url": "moling-1.0.7.8.zip",
-  "size": 10621351,
-  "sha256": "adbc37ec5f81714ad4bfe6b4f2415a9c91839f375d1fb7ebdad371c1440e56a4",
-  "releasedAt": "2027-01-02T18:34:26+08:00"
+  "version": "1.0.7.9",
+  "notes": "修复 1.0.7.8 省电睡眠失效：内部闲置计时器（CollectMS/Battle/ClearMemory 等）被误当成常驻“已就绪”，睡眠守卫永远为真导致从不关闭模拟器；现在就绪判断与 Check_Tasks 一致。睡眠中 Pause/Stop/Sleep 到点会提前唤醒；排程倒计时按 ≥1天 D.HH:MM:SS 规则显示。",
+  "url": "moling-1.0.7.9.zip",
+  "size": 10621427,
+  "sha256": "577a8b64fc7352157c394579213fbb20a35da180a838a45957df5724e6a4e920",
+  "releasedAt": "2027-01-02T19:42:36+08:00"
 }
